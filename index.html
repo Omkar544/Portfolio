@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Omkar Gore | Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <script defer src="script.js"></script>
+</head>
+
+<body class="bg-gray-900 text-white font-sans">
+
+  <!-- Navbar -->
+  <nav class="bg-gray-800 p-4 fixed w-full top-0 shadow-lg z-10">
+    <div class="container mx-auto flex justify-between items-center">
+      <h1 class="text-xl font-bold text-indigo-400">Omkar Gore</h1>
+      <ul class="flex space-x-6">
+        <li><a href="#home" class="hover:text-indigo-400">Home</a></li>
+        <li><a href="#experience" class="hover:text-indigo-400">Experience</a></li>
+        <li><a href="#projects" class="hover:text-indigo-400">Projects</a></li>
+        <li><a href="#skills" class="hover:text-indigo-400">Skills</a></li>
+        <li><a href="#education" class="hover:text-indigo-400">Education</a></li>
+        <li><a href="#awards" class="hover:text-indigo-400">Awards</a></li>
+        <li><a href="#contact" class="hover:text-indigo-400">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+ <!-- Intro Section -->
+<section id="home" class="min-h-screen flex flex-col justify-center px-8 md:px-24 pt-24 bg-gray-900">
+  <div class="flex flex-col md:flex-row items-center justify-between gap-10">
+
+    <!-- Left Side: Text -->
+    <div class="md:w-2/3">
+      <h2 class="text-5xl font-bold mb-6 text-indigo-400">Hi, I'm Omkar Gore 👋</h2>
+      <p class="text-lg text-gray-300 mb-6 leading-relaxed">
+        I’m an enthusiastic IT student with strong skills in <b>Python, Data Science, Machine Learning, Deep Learning, and Web Development</b>.
+        I’m deeply passionate about building AI-driven solutions and developing intelligent systems that merge data and technology to create meaningful real-world impact.
+        I value continuous learning, collaboration, and leading through innovation and integrity.
+      </p>
+      <p class="text-lg text-gray-300 mb-10 leading-relaxed">
+        As the <b>President of the Central Coding Club (JJMCOE)</b> and <b>President of ITESA (Information Technology Engineering Students’ Association)</b>,
+        I’ve successfully led and organized multiple <b>technical and non-technical events</b> such as coding competitions, project expos, hackathons, and seminars.
+        These leadership roles have strengthened my teamwork, event management, and mentorship skills,
+        guiding fellow students toward innovation and excellence in technology.
+      </p>
+      <div class="flex flex-wrap gap-4">
+        <a href="mailto:ogore3414@gmail.com" class="bg-indigo-500 hover:bg-indigo-600 px-6 py-3 rounded-lg font-semibold">Email Me</a>
+        <a href="https://www.linkedin.com/in/omkar-gore-554a081bb/" target="_blank" class="bg-gray-700 hover:bg-gray-600 px-6 py-3 rounded-lg font-semibold">LinkedIn</a>
+        <a href="https://github.com/Omkar544" target="_blank" class="bg-gray-700 hover:bg-gray-600 px-6 py-3 rounded-lg font-semibold">GitHub</a>
+      </div>
+    </div>
+
+    <!-- Right Side: Photo -->
+<div class="md:w-1/3 flex justify-center md:justify-end">
+  <div class="rounded-full border-8 border-indigo-400 p-2 shadow-2xl hover:scale-105 transition-transform duration-300">
+    <img src="profile.jpg" alt="Omkar Gore"
+         class="rounded-full w-80 h-80 object-cover object-top shadow-lg">
+  </div>
+</div>
+
+
+  </div>
+</section>
+
+  <!-- Experience Section -->
+  <section id="experience" class="py-20 bg-gray-800">
+    <div class="container mx-auto px-6 md:px-20">
+      <h2 class="text-3xl font-bold mb-12 text-indigo-400 text-center">Experience</h2>
+
+      <div class="bg-gray-700 p-6 rounded-xl shadow-lg mb-8">
+        <h3 class="text-2xl font-semibold text-indigo-300 mb-2">Artificial Intelligence Intern</h3>
+        <p class="text-gray-300 italic mb-2">Codec Technologies Pvt. Ltd. | June 2025 – August 2025</p>
+        <ul class="list-disc list-inside text-gray-300 space-y-2">
+          <li>Completed a 3-month AICTE & ICAC approved internship focused on Artificial Intelligence applications.</li>
+          <li>Developed and trained AI models for predictive data-driven solutions using Python and ML tools.</li>
+          <li>Collaborated with mentors to optimize model performance and automate analytical workflows.</li>
+        </ul>
+      </div>
+
+      <div class="bg-gray-700 p-6 rounded-xl shadow-lg">
+        <h3 class="text-2xl font-semibold text-indigo-300 mb-2">Intern</h3>
+        <p class="text-gray-300 italic mb-2">Edunet Company | August 2024 – August 2024</p>
+        <ul class="list-disc list-inside text-gray-300 space-y-2">
+          <li>Worked on AI and cloud-based projects, gaining hands-on experience with modern cloud infrastructure.</li>
+          <li>Contributed to developing and deploying machine learning models with real-world data preprocessing.</li>
+          <li>Focused on scalable solutions and collaborative problem-solving using cloud-based ML services.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="py-20 bg-gray-900">
+    <div class="container mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-12 text-indigo-400">Projects</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-gray-800 p-6 rounded-xl shadow-lg hover:shadow-indigo-500 transition">
+          <h3 class="text-xl font-semibold mb-2">CuraMind Healthcare App</h3>
+          <p class="text-sm text-gray-300 mb-4">
+            AI-driven health assessment app integrating ML, Deep Learning, and NLP to generate personalized health reports using FastAPI and Flutter.
+          </p>
+          <a href="#" target="_blank" class="bg-indigo-500 hover:bg-indigo-600 px-4 py-2 rounded-lg inline-block">View on GitHub</a>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-xl shadow-lg hover:shadow-indigo-500 transition">
+          <h3 class="text-xl font-semibold mb-2">Real-time PPE Monitoring System</h3>
+          <p class="text-sm text-gray-300 mb-4">
+            Computer Vision system to detect helmets, gloves, and safety gear in industrial environments ensuring PPE compliance.
+          </p>
+          <a href="https://github.com/Omkar544/PPEGuard_Detection_AI.git" target="_blank" class="bg-indigo-500 hover:bg-indigo-600 px-4 py-2 rounded-lg inline-block">View on GitHub</a>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-xl shadow-lg hover:shadow-indigo-500 transition">
+          <h3 class="text-xl font-semibold mb-2">Automated Feedback System</h3>
+          <p class="text-sm text-gray-300 mb-4">
+            Machine Learning-based feedback generator for teachers and students using Python, Flask, and Tailwind CSS.
+          </p>
+          <a href="https://github.com/Omkar544/GDG-Automated-Feedback-Project.git" target="_blank" class="bg-indigo-500 hover:bg-indigo-600 px-4 py-2 rounded-lg inline-block">View on GitHub</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="py-20 bg-gray-800">
+    <div class="container mx-auto px-6 md:px-20">
+      <h2 class="text-3xl font-bold mb-12 text-indigo-400 text-center">Skills</h2>
+
+      <div class="bg-gray-900 p-8 rounded-xl shadow-lg max-w-5xl mx-auto text-gray-300 leading-relaxed">
+        <div class="mb-6">
+          <h3 class="text-xl font-semibold text-indigo-300 mb-3">Programming Languages</h3>
+          <ul class="list-disc list-inside space-y-2">
+            <li>Python</li><li>C++</li><li>Java</li><li>ASP.NET</li><li>PHP</li>
+            <li>Developing efficient, data-driven, and AI-powered applications.</li>
+          </ul>
+        </div>
+        <div class="mb-6">
+          <h3 class="text-xl font-semibold text-indigo-300 mb-3">Web Development</h3>
+          <ul class="list-disc list-inside space-y-2">
+            <li>HTML, CSS, JavaScript</li><li>Flask, FastAPI</li><li>Tailwind CSS, Bootstrap</li>
+            <li>Responsive, user-friendly, and dynamic web interfaces</li>
+          </ul>
+        </div>
+        <div class="mb-6">
+          <h3 class="text-xl font-semibold text-indigo-300 mb-3">Database Management</h3>
+          <ul class="list-disc list-inside space-y-2">
+            <li>SQL and MongoDB</li><li>Structured and unstructured data handling</li>
+            <li>Database optimization and integration</li>
+          </ul>
+        </div>
+        <div class="mb-6">
+          <h3 class="text-xl font-semibold text-indigo-300 mb-3">Data Science & AI</h3>
+          <ul class="list-disc list-inside space-y-2">
+            <li>Data preprocessing, analysis, and visualization</li><li>Machine Learning and Deep Learning</li>
+            <li>Natural Language Processing (NLP)</li><li>Predictive analytics and intelligent automation</li>
+          </ul>
+        </div>
+        <div class="mb-6">
+          <h3 class="text-xl font-semibold text-indigo-300 mb-3">Data Visualization</h3>
+          <ul class="list-disc list-inside space-y-2">
+            <li>Power BI, Matplotlib, Seaborn</li><li>Interactive dashboards and reports</li>
+            <li>Data-driven storytelling</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-xl font-semibold text-indigo-300 mb-3">Cloud Computing</h3>
+          <ul class="list-disc list-inside space-y-2">
+            <li>Cloud deployment and integration of AI-based solutions</li>
+            <li>Scalable and secure infrastructure for ML models</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education" class="py-20 bg-gray-900 text-center">
+    <div class="container mx-auto">
+      <h2 class="text-3xl font-bold mb-12 text-indigo-400">Education</h2>
+      <div class="space-y-6">
+        <div>
+          <h3 class="text-xl font-semibold">B.Tech in Information Technology</h3>
+          <p class="text-gray-300">Dr. J. J. Magdum College of Engineering, Jaysingpur (2023–2026)</p>
+        </div>
+        <div>
+          <h3 class="text-xl font-semibold">Diploma in Information Technology</h3>
+          <p class="text-gray-300">Sharad Institute of Technology, Polytechnic, Yadrav (2018–2021)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Awards Section -->
+  <section id="awards" class="py-20 bg-gray-800 text-center">
+    <div class="container mx-auto">
+      <h2 class="text-3xl font-bold mb-12 text-indigo-400">Awards & Achievements</h2>
+      <div class="bg-gray-700 p-6 rounded-xl shadow-lg max-w-3xl mx-auto">
+        <h3 class="text-xl font-semibold mb-2">🏆 1st Place — ImPetus Technical Event</h3>
+        <p class="text-gray-300">
+          Achieved <b>1st position</b> in the <b>ImPetus Technical Event</b> organized by <b>Sharad Institute of Engineering</b> during Diploma.
+          Recognized for innovation, coding excellence, and presentation skills.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 bg-gray-800 text-center">
+    <div class="container mx-auto">
+      <h2 class="text-3xl font-bold mb-12 text-indigo-400">Contact</h2>
+      <p class="text-gray-300 mb-6">Let’s connect! You can reach me through LinkedIn or Email for collaborations or opportunities.</p>
+      <div class="flex justify-center space-x-6">
+        <a href="mailto:ogore3414@gmail.com" class="bg-indigo-500 hover:bg-indigo-600 px-6 py-3 rounded-lg font-semibold">Email</a>
+        <a href="https://www.linkedin.com/in/omkar-gore-554a081bb/" target="_blank" class="bg-gray-700 hover:bg-gray-600 px-6 py-3 rounded-lg font-semibold">LinkedIn</a>
+        <a href="https://github.com/Omkar544" target="_blank" class="bg-gray-700 hover:bg-gray-600 px-6 py-3 rounded-lg font-semibold">GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-gray-900 py-6 text-center">
+    <p class="text-gray-400">&copy; 2025 Omkar Gore | Portfolio</p>
+  </footer>
+</body>
+</html>
